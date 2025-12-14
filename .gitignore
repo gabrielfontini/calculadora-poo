@@ -1,0 +1,11 @@
+# Ignorar executaveis e objetos compilados
+*.exe
+*.o
+*.obj
+
+# Ignorar arquivo de estado binario da calculadora
+calc.state
+
+# Ignorar pastas de configuracao de IDE (se houver)
+.vscode/
+.idea/
